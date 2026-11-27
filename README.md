@@ -14,6 +14,7 @@ El control de bajo nivel corre en el LattePanda Alpha: [`caddy_ai2_ros2_robot_lo
 | `caddy_ai2_ros2_robot_description_publisher` | Publicador de `robot_description` |
 | `caddy_ai2_ros2_sensors_rs_helios_5515` | LiDAR 3D RoboSense Helios RS-5515 |
 | `caddy_ai2_ros2_imu_vectornav_vn100` | IMU VectorNav VN-100 |
+| `caddy_ai2_ros2_sensors_hokuyo_yvt_x002` | LiDAR 3D Hokuyo YVT-X002 (opcional); driver probado a 20 Hz, launch del paquete sin verificar |
 | `caddy_ai2_ros2_camera_zed_2i` | Dos ZED 2i (disposición A: dos delanteras, o B: delantera y trasera) |
 | `caddy_ai2_ros2_sensors_gps_ublox` | GPS u-blox M8 secundario de la Jetson (el principal es el SBG del LattePanda) (NEO-M8P-2, HPG REF); nodo probado, 5 Hz, sin fix aún |
 
